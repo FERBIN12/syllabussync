@@ -1,6 +1,6 @@
 # SyllabusSync
 
-**Every syllabus deadline in your calendar, in one minute.** Drop your course syllabus PDFs, review every dated item next to the sentence it came from, get warned about exam clashes and crunch weeks, and export a `.ics` calendar. Runs fully in your browser: your files are never uploaded.
+**Every syllabus deadline in your calendar, checked against its source.** Drop your course syllabus PDFs, review every dated item next to the sentence it came from, get warned about exam clashes and crunch weeks, and export a `.ics` calendar. Runs fully in your browser: your files are never uploaded.
 
 Live demo: https://ferbin12.github.io/syllabussync/ (click **Try a sample**)
 
@@ -8,7 +8,7 @@ Live demo: https://ferbin12.github.io/syllabussync/ (click **Try a sample**)
 
 ## The problem
 
-At the start of every semester a student gets 4 to 6 syllabi, each with 20 to 60 dates buried in tables, week ranges ("Week 5 (Oct 2-6)") and prose. Copying them into a calendar by hand takes an hour, mistakes are silent, and the week where three things are due on the same Thursday is only noticed when it arrives.
+A student gets one syllabus per course, and the dates hide in tables, week ranges ("Week 5 (Oct 2-6)") and prose: the 8 public syllabi in our eval hold 154 dated items, about 19 each. Copying them into a calendar by hand is slow, a typo is silent, and the week where three things are due on the same Thursday is only noticed when it arrives.
 
 ## What it does
 
