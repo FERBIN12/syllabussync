@@ -1,0 +1,55 @@
+{
+ "file": "s8.pdf",
+ "course": "BCIS 1305 (Lamar State College Port Arthur)",
+ "semester_start": "2024-08-26",
+ "split": "heldout",
+ "source": "https://www2.lamarpa.edu/syllabus/MajAsgn/BCIS_1305_1H_202490_P00197789.pdf",
+ "labeled_by": "AI agent (Claude Code) reading the pdf.js text of the PDF; spot-checked",
+ "items": [
+  {
+   "date": "2024-09-02",
+   "type": "no-class",
+   "key": "Labor Day"
+  },
+  {
+   "date": "2024-09-30",
+   "type": "deadline",
+   "key": "drop"
+  },
+  {
+   "date": "2024-09-30",
+   "type": "exam",
+   "key": "Exam 1"
+  },
+  {
+   "date": "2024-10-28",
+   "type": "exam",
+   "key": "Exam 2"
+  },
+  {
+   "date": "2024-11-25",
+   "type": "deadline",
+   "key": "drop"
+  },
+  {
+   "date": "2024-11-27",
+   "type": "no-class",
+   "key": "Thanksgiving"
+  },
+  {
+   "date": "2024-12-02",
+   "type": "exam",
+   "key": "Exam 3"
+  },
+  {
+   "date": "2024-12-09",
+   "type": "exam",
+   "key": "Exam 3 (part 2)"
+  },
+  {
+   "date": "2024-12-12",
+   "type": "deadline",
+   "key": "Last Class Day"
+  }
+ ]
+}

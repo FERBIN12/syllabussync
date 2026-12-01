@@ -1,0 +1,240 @@
+{
+ "file": "s11.pdf",
+ "course": "MATH 2417 (UT Dallas)",
+ "semester_start": "2024-08-19",
+ "split": "heldout",
+ "source": "https://dox.utdallas.edu/syl146658",
+ "labeled_by": "AI agent (Claude Code) reading the pdf.js text of the PDF; spot-checked",
+ "items": [
+  {
+   "date": "2024-08-23",
+   "type": "assignment",
+   "key": "D1"
+  },
+  {
+   "date": "2024-08-30",
+   "type": "assignment",
+   "key": "D2"
+  },
+  {
+   "date": "2024-09-06",
+   "type": "assignment",
+   "key": "D3"
+  },
+  {
+   "date": "2024-09-13",
+   "type": "assignment",
+   "key": "D4"
+  },
+  {
+   "date": "2024-09-20",
+   "type": "assignment",
+   "key": "D5"
+  },
+  {
+   "date": "2024-09-29",
+   "type": "assignment",
+   "key": "D6"
+  },
+  {
+   "date": "2024-10-04",
+   "type": "assignment",
+   "key": "D7"
+  },
+  {
+   "date": "2024-10-11",
+   "type": "assignment",
+   "key": "D8"
+  },
+  {
+   "date": "2024-10-18",
+   "type": "assignment",
+   "key": "D9"
+  },
+  {
+   "date": "2024-10-25",
+   "type": "assignment",
+   "key": "D10"
+  },
+  {
+   "date": "2024-11-03",
+   "type": "assignment",
+   "key": "D11"
+  },
+  {
+   "date": "2024-11-08",
+   "type": "assignment",
+   "key": "D12"
+  },
+  {
+   "date": "2024-11-17",
+   "type": "assignment",
+   "key": "D13"
+  },
+  {
+   "date": "2024-12-01",
+   "type": "assignment",
+   "key": "D14"
+  },
+  {
+   "date": "2024-08-25",
+   "type": "assignment",
+   "key": "P1"
+  },
+  {
+   "date": "2024-09-01",
+   "type": "assignment",
+   "key": "P2"
+  },
+  {
+   "date": "2024-09-08",
+   "type": "assignment",
+   "key": "P3"
+  },
+  {
+   "date": "2024-09-15",
+   "type": "assignment",
+   "key": "P4"
+  },
+  {
+   "date": "2024-09-22",
+   "type": "assignment",
+   "key": "P5"
+  },
+  {
+   "date": "2024-10-06",
+   "type": "assignment",
+   "key": "P6"
+  },
+  {
+   "date": "2024-10-13",
+   "type": "assignment",
+   "key": "P7"
+  },
+  {
+   "date": "2024-10-20",
+   "type": "assignment",
+   "key": "P8"
+  },
+  {
+   "date": "2024-10-27",
+   "type": "assignment",
+   "key": "P9"
+  },
+  {
+   "date": "2024-11-10",
+   "type": "assignment",
+   "key": "P10"
+  },
+  {
+   "date": "2024-11-19",
+   "type": "assignment",
+   "key": "P11"
+  },
+  {
+   "date": "2024-08-28",
+   "type": "quiz",
+   "key": "Q1"
+  },
+  {
+   "date": "2024-09-04",
+   "type": "quiz",
+   "key": "Q2"
+  },
+  {
+   "date": "2024-09-11",
+   "type": "quiz",
+   "key": "Q3"
+  },
+  {
+   "date": "2024-09-18",
+   "type": "quiz",
+   "key": "Q4"
+  },
+  {
+   "date": "2024-10-02",
+   "type": "quiz",
+   "key": "Q5"
+  },
+  {
+   "date": "2024-10-09",
+   "type": "quiz",
+   "key": "Q6"
+  },
+  {
+   "date": "2024-10-16",
+   "type": "quiz",
+   "key": "Q7"
+  },
+  {
+   "date": "2024-10-23",
+   "type": "quiz",
+   "key": "Q8"
+  },
+  {
+   "date": "2024-11-06",
+   "type": "quiz",
+   "key": "Q9"
+  },
+  {
+   "date": "2024-11-13",
+   "type": "quiz",
+   "key": "Q10"
+  },
+  {
+   "date": "2024-11-20",
+   "type": "quiz",
+   "key": "Q11"
+  },
+  {
+   "date": "2024-09-27",
+   "type": "exam",
+   "key": "Exam 1"
+  },
+  {
+   "date": "2024-11-01",
+   "type": "exam",
+   "key": "Exam 2"
+  },
+  {
+   "date": "2024-12-09",
+   "type": "exam",
+   "key": "Final"
+  },
+  {
+   "date": "2024-08-20",
+   "type": "deadline",
+   "key": "Classes begin"
+  },
+  {
+   "date": "2024-09-04",
+   "type": "deadline",
+   "key": "Drop"
+  },
+  {
+   "date": "2024-11-05",
+   "type": "deadline",
+   "key": "Drop a Course"
+  },
+  {
+   "date": "2024-11-25",
+   "type": "no-class",
+   "key": "Fall Break"
+  },
+  {
+   "date": "2024-11-28",
+   "type": "no-class",
+   "key": "Thanksgiving"
+  },
+  {
+   "date": "2024-12-05",
+   "type": "deadline",
+   "key": "Last Day of Classes"
+  },
+  {
+   "date": "2024-12-06",
+   "type": "no-class",
+   "key": "No Class"
+  }
+ ]
+}

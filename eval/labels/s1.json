@@ -1,0 +1,200 @@
+{
+ "file": "s1.pdf",
+ "course": "MATH 241 (Windward CC)",
+ "semester_start": "2024-08-26",
+ "split": "dev",
+ "source": "https://windward.hawaii.edu/wp-content/uploads/sites/3/syllabus/2024/Fall/Fall2024-MATH241-64199.pdf",
+ "labeled_by": "AI agent (Claude Code) reading the pdf.js text of the PDF; spot-checked",
+ "items": [
+  {
+   "date": "2024-08-28",
+   "type": "assignment",
+   "key": "HW #01"
+  },
+  {
+   "date": "2024-08-31",
+   "type": "assignment",
+   "key": "HW #02"
+  },
+  {
+   "date": "2024-09-04",
+   "type": "assignment",
+   "key": "HW #03"
+  },
+  {
+   "date": "2024-09-07",
+   "type": "assignment",
+   "key": "HW #04"
+  },
+  {
+   "date": "2024-09-11",
+   "type": "assignment",
+   "key": "HW #05"
+  },
+  {
+   "date": "2024-09-14",
+   "type": "assignment",
+   "key": "HW #06"
+  },
+  {
+   "date": "2024-09-18",
+   "type": "assignment",
+   "key": "HW #07"
+  },
+  {
+   "date": "2024-09-25",
+   "type": "assignment",
+   "key": "HW #08"
+  },
+  {
+   "date": "2024-09-28",
+   "type": "assignment",
+   "key": "HW #09"
+  },
+  {
+   "date": "2024-10-02",
+   "type": "assignment",
+   "key": "HW #10"
+  },
+  {
+   "date": "2024-10-05",
+   "type": "assignment",
+   "key": "HW #11"
+  },
+  {
+   "date": "2024-10-09",
+   "type": "assignment",
+   "key": "HW #12"
+  },
+  {
+   "date": "2024-10-12",
+   "type": "assignment",
+   "key": "HW #13"
+  },
+  {
+   "date": "2024-10-16",
+   "type": "assignment",
+   "key": "HW #14"
+  },
+  {
+   "date": "2024-10-23",
+   "type": "assignment",
+   "key": "HW #15"
+  },
+  {
+   "date": "2024-10-26",
+   "type": "assignment",
+   "key": "HW #16"
+  },
+  {
+   "date": "2024-10-30",
+   "type": "assignment",
+   "key": "HW #17"
+  },
+  {
+   "date": "2024-11-02",
+   "type": "assignment",
+   "key": "HW #18"
+  },
+  {
+   "date": "2024-11-06",
+   "type": "assignment",
+   "key": "HW #19"
+  },
+  {
+   "date": "2024-11-09",
+   "type": "assignment",
+   "key": "HW #20"
+  },
+  {
+   "date": "2024-11-16",
+   "type": "assignment",
+   "key": "HW #21"
+  },
+  {
+   "date": "2024-11-20",
+   "type": "assignment",
+   "key": "HW #22"
+  },
+  {
+   "date": "2024-11-23",
+   "type": "assignment",
+   "key": "HW #23"
+  },
+  {
+   "date": "2024-11-27",
+   "type": "assignment",
+   "key": "HW #24"
+  },
+  {
+   "date": "2024-11-30",
+   "type": "assignment",
+   "key": "HW #25"
+  },
+  {
+   "date": "2024-12-04",
+   "type": "assignment",
+   "key": "HW #26"
+  },
+  {
+   "date": "2024-12-07",
+   "type": "assignment",
+   "key": "HW #27"
+  },
+  {
+   "date": "2024-09-21",
+   "type": "exam",
+   "key": "Exam 1"
+  },
+  {
+   "date": "2024-10-19",
+   "type": "exam",
+   "key": "Exam 2"
+  },
+  {
+   "date": "2024-11-13",
+   "type": "exam",
+   "key": "Exam 3"
+  },
+  {
+   "date": "2024-12-11",
+   "type": "exam",
+   "key": "Exam 4"
+  },
+  {
+   "date": "2024-12-16",
+   "type": "exam",
+   "key": "Final Exam"
+  },
+  {
+   "date": "2024-12-15",
+   "type": "deadline",
+   "key": "late work"
+  },
+  {
+   "date": "2024-09-17",
+   "type": "deadline",
+   "key": "withdraw"
+  },
+  {
+   "date": "2024-09-02",
+   "type": "no-class",
+   "key": "Labor Day"
+  },
+  {
+   "date": "2024-11-05",
+   "type": "no-class",
+   "key": "Election Day"
+  },
+  {
+   "date": "2024-11-11",
+   "type": "no-class",
+   "key": "Veterans"
+  },
+  {
+   "date": "2024-11-28",
+   "type": "no-class",
+   "key": "Thanksgiving"
+  }
+ ]
+}

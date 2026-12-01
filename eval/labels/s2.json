@@ -1,0 +1,50 @@
+{
+ "file": "s2.pdf",
+ "course": "MA 262 (Purdue)",
+ "semester_start": "2024-08-19",
+ "split": "heldout",
+ "source": "https://www.math.purdue.edu/academic/courses/semester/202510/ma26200/MA262--Fall-2024-SYLLABUS.pdf",
+ "labeled_by": "AI agent (Claude Code) reading the pdf.js text of the PDF; spot-checked",
+ "items": [
+  {
+   "date": "2024-08-19",
+   "type": "deadline",
+   "key": "Classes begin"
+  },
+  {
+   "date": "2024-09-02",
+   "type": "no-class",
+   "key": "Labor Day"
+  },
+  {
+   "date": "2024-10-01",
+   "type": "exam",
+   "key": "Midterm Exam 1"
+  },
+  {
+   "date": "2024-11-19",
+   "type": "exam",
+   "key": "Midterm Exam 2"
+  },
+  {
+   "date": "2024-10-07",
+   "type": "no-class",
+   "key": "Fall Break"
+  },
+  {
+   "date": "2024-11-27",
+   "type": "no-class",
+   "key": "Thanksgiving"
+  },
+  {
+   "date": "2024-12-09",
+   "type": "exam",
+   "key": "Final Exams"
+  },
+  {
+   "date": "2024-12-07",
+   "type": "deadline",
+   "key": "Classes end"
+  }
+ ]
+}

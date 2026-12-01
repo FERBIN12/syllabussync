@@ -1,0 +1,59 @@
+{
+ "split": "heldout",
+ "files": [
+  {
+   "file": "s11.pdf",
+   "course": "MATH 2417 (UT Dallas)",
+   "labels": 46,
+   "preds": 53,
+   "P": "0.66",
+   "R": "0.76",
+   "baseP": "0.52",
+   "baseR": "0.52"
+  },
+  {
+   "file": "s2.pdf",
+   "course": "MA 262 (Purdue)",
+   "labels": 8,
+   "preds": 9,
+   "P": "0.89",
+   "R": "1.00",
+   "baseP": "0.80",
+   "baseR": "1.00"
+  },
+  {
+   "file": "s6.pdf",
+   "course": "MA 26500 (Purdue)",
+   "labels": 8,
+   "preds": 12,
+   "P": "0.67",
+   "R": "1.00",
+   "baseP": "0.57",
+   "baseR": "1.00"
+  },
+  {
+   "file": "s8.pdf",
+   "course": "BCIS 1305 (Lamar State College Port Arthur)",
+   "labels": 9,
+   "preds": 9,
+   "P": "0.89",
+   "R": "0.89",
+   "baseP": "0.33",
+   "baseR": "0.67"
+  }
+ ],
+ "syllabussync": {
+  "precision": 0.711,
+  "recall": 0.831,
+  "date_exact": 0.966,
+  "labels": 71,
+  "predictions": 83
+ },
+ "baseline": {
+  "precision": 0.523,
+  "recall": 0.648,
+  "date_exact": 0.674,
+  "labels": 71,
+  "predictions": 88
+ }
+}

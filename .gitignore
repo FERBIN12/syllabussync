@@ -1,0 +1,10 @@
+PLAN.md
+STATE.md
+video/
+eval/syllabi/
+node_modules/
+*.mp4
+*.webm
+*.gif
+.env
+__pycache__/

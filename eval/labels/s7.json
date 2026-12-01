@@ -1,0 +1,100 @@
+{
+ "file": "s7.pdf",
+ "course": "CSE 1322 (Kennesaw State)",
+ "semester_start": "2024-08-12",
+ "split": "dev",
+ "source": "https://www.kennesaw.edu/ccse/first-year-experience/old_syllabi/fall2024/cse1322_schedule_fall24.pdf",
+ "labeled_by": "AI agent (Claude Code) reading the pdf.js text of the PDF; spot-checked",
+ "items": [
+  {
+   "date": "2024-08-25",
+   "type": "quiz",
+   "key": "Quiz 1"
+  },
+  {
+   "date": "2024-09-01",
+   "type": "quiz",
+   "key": "Quiz 2"
+  },
+  {
+   "date": "2024-09-15",
+   "type": "quiz",
+   "key": "Quiz 3"
+  },
+  {
+   "date": "2024-09-22",
+   "type": "quiz",
+   "key": "Quiz 4"
+  },
+  {
+   "date": "2024-10-06",
+   "type": "quiz",
+   "key": "Quiz 5"
+  },
+  {
+   "date": "2024-10-13",
+   "type": "quiz",
+   "key": "Quiz 6"
+  },
+  {
+   "date": "2024-10-20",
+   "type": "quiz",
+   "key": "Quiz 7"
+  },
+  {
+   "date": "2024-10-27",
+   "type": "quiz",
+   "key": "Quiz 8"
+  },
+  {
+   "date": "2024-11-10",
+   "type": "quiz",
+   "key": "Quiz 9"
+  },
+  {
+   "date": "2024-11-24",
+   "type": "quiz",
+   "key": "Quiz 10"
+  },
+  {
+   "date": "2024-09-23",
+   "type": "exam",
+   "key": "Test 1"
+  },
+  {
+   "date": "2024-10-28",
+   "type": "exam",
+   "key": "Test 2"
+  },
+  {
+   "date": "2024-12-03",
+   "type": "exam",
+   "key": "Final"
+  },
+  {
+   "date": "2024-09-02",
+   "type": "no-class",
+   "key": "Labor Day"
+  },
+  {
+   "date": "2024-11-25",
+   "type": "no-class",
+   "key": "Thanksgiving"
+  },
+  {
+   "date": "2024-12-02",
+   "type": "deadline",
+   "key": "Last Day of Classes"
+  },
+  {
+   "date": "2024-08-16",
+   "type": "deadline",
+   "key": "Add/Drop"
+  },
+  {
+   "date": "2024-10-25",
+   "type": "deadline",
+   "key": "Withdraw"
+  }
+ ]
+}

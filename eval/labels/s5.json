@@ -1,0 +1,90 @@
+{
+ "file": "s5.pdf",
+ "course": "MATH 1314 (UNT Dallas)",
+ "semester_start": "2024-08-26",
+ "split": "dev",
+ "source": "https://www.untdallas.edu/hb2504/syllabi/math-1314-becksmith-fa24.pdf",
+ "labeled_by": "AI agent (Claude Code) reading the pdf.js text of the PDF; spot-checked",
+ "items": [
+  {
+   "date": "2024-09-20",
+   "type": "assignment",
+   "key": "Assignments"
+  },
+  {
+   "date": "2024-10-12",
+   "type": "assignment",
+   "key": "Assignments"
+  },
+  {
+   "date": "2024-11-15",
+   "type": "project",
+   "key": "Project"
+  },
+  {
+   "date": "2024-12-06",
+   "type": "assignment",
+   "key": "Late"
+  },
+  {
+   "date": "2024-09-16",
+   "type": "exam",
+   "key": "Exam 1"
+  },
+  {
+   "date": "2024-10-07",
+   "type": "exam",
+   "key": "Exam 2"
+  },
+  {
+   "date": "2024-11-11",
+   "type": "exam",
+   "key": "Exam 3"
+  },
+  {
+   "date": "2024-12-09",
+   "type": "exam",
+   "key": "Final Exam"
+  },
+  {
+   "date": "2024-09-02",
+   "type": "no-class",
+   "key": "Labor Day"
+  },
+  {
+   "date": "2024-11-28",
+   "type": "no-class",
+   "key": "Thanksgiving"
+  },
+  {
+   "date": "2024-12-06",
+   "type": "no-class",
+   "key": "Reading Day"
+  },
+  {
+   "date": "2024-08-26",
+   "type": "deadline",
+   "key": "First Day"
+  },
+  {
+   "date": "2024-08-29",
+   "type": "deadline",
+   "key": "add"
+  },
+  {
+   "date": "2024-09-11",
+   "type": "deadline",
+   "key": "drop"
+  },
+  {
+   "date": "2024-10-07",
+   "type": "exam",
+   "key": "Midterm Exams"
+  },
+  {
+   "date": "2024-12-09",
+   "type": "exam",
+   "key": "Final Exams"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "split": "dev",
+ "files": [
+  {
+   "file": "s1.pdf",
+   "course": "MATH 241 (Windward CC)",
+   "labels": 38,
+   "preds": 39,
+   "P": "0.97",
+   "R": "1.00",
+   "baseP": "1.00",
+   "baseR": "1.00"
+  },
+  {
+   "file": "s3.pdf",
+   "course": "ECE 46300 (Purdue)",
+   "labels": 11,
+   "preds": 13,
+   "P": "0.77",
+   "R": "0.91",
+   "baseP": "0.56",
+   "baseR": "0.91"
+  },
+  {
+   "file": "s5.pdf",
+   "course": "MATH 1314 (UNT Dallas)",
+   "labels": 16,
+   "preds": 20,
+   "P": "0.65",
+   "R": "0.81",
+   "baseP": "0.27",
+   "baseR": "0.50"
+  },
+  {
+   "file": "s7.pdf",
+   "course": "CSE 1322 (Kennesaw State)",
+   "labels": 18,
+   "preds": 21,
+   "P": "0.86",
+   "R": "1.00",
+   "baseP": "0.53",
+   "baseR": "1.00"
+  }
+ ],
+ "syllabussync": {
+  "precision": 0.849,
+  "recall": 0.952,
+  "date_exact": 0.962,
+  "labels": 83,
+  "predictions": 93
+ },
+ "baseline": {
+  "precision": 0.617,
+  "recall": 0.892,
+  "date_exact": 0.635,
+  "labels": 83,
+  "predictions": 120
+ }
+}

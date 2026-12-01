@@ -1,0 +1,50 @@
+{
+ "file": "s6.pdf",
+ "course": "MA 26500 (Purdue)",
+ "semester_start": "2024-08-19",
+ "split": "heldout",
+ "source": "https://www.math.purdue.edu/~zhang500/MA265_FS2024/MA26500Groundrules_Fall_2024.pdf",
+ "labeled_by": "AI agent (Claude Code) reading the pdf.js text of the PDF; spot-checked",
+ "items": [
+  {
+   "date": "2024-10-02",
+   "type": "exam",
+   "key": "Exam 1"
+  },
+  {
+   "date": "2024-11-05",
+   "type": "exam",
+   "key": "Exam 2"
+  },
+  {
+   "date": "2024-08-19",
+   "type": "deadline",
+   "key": "Classes begin"
+  },
+  {
+   "date": "2024-09-02",
+   "type": "no-class",
+   "key": "No class"
+  },
+  {
+   "date": "2024-10-07",
+   "type": "no-class",
+   "key": "Fall break"
+  },
+  {
+   "date": "2024-11-27",
+   "type": "no-class",
+   "key": "Thanksgiving"
+  },
+  {
+   "date": "2024-12-07",
+   "type": "deadline",
+   "key": "Classes end"
+  },
+  {
+   "date": "2024-12-09",
+   "type": "exam",
+   "key": "Final Exams"
+  }
+ ]
+}

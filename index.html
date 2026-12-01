@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SyllabusSync: every syllabus date in your calendar</title>
+<meta name="description" content="Drop your syllabus PDFs, review every deadline, export to your calendar. Runs fully in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo" aria-hidden="true">&#128197;</span> SyllabusSync</div>
+  <p class="tag">Every syllabus deadline, in your calendar, in one minute. Your files never leave this browser.</p>
+</header>
+<main>
+  <section class="card" id="inputCard">
+    <h2>1. Add your syllabi</h2>
+    <div class="settings">
+      <label>Semester start <input type="date" id="semStart" value="2027-01-12"></label>
+      <label>Course name (for pasted text) <input type="text" id="courseName" placeholder="e.g. BIO 210"></label>
+    </div>
+    <div id="drop" class="drop" tabindex="0">
+      <p><strong>Drop syllabus PDFs here</strong> or <label class="linkish">browse<input type="file" id="fileInput" accept=".pdf,.txt,application/pdf,text/plain" multiple hidden></label></p>
+      <p class="muted">PDF text is read locally with pdf.js. Nothing is uploaded.</p>
+    </div>
+    <details id="pasteBox"><summary>...or paste syllabus text</summary>
+      <textarea id="pasteText" rows="8" placeholder="Paste the schedule section of a syllabus"></textarea>
+      <button id="parsePaste" class="btn">Extract dates from text</button>
+    </details>
+    <div class="row"><button id="sampleBtn" class="btn primary">Try a sample</button><button id="clearBtn" class="btn ghost">Clear all</button><span id="status" class="muted" role="status"></span></div>
+  </section>
+
+  <section class="card" id="conflictCard" hidden>
+    <h2>2. Heads up</h2>
+    <ul id="conflicts" class="conflicts"></ul>
+  </section>
+
+  <section class="card" id="reviewCard" hidden>
+    <h2>3. Review <span id="count" class="pill"></span></h2>
+    <p class="muted">Every row shows the sentence it came from. Rows marked <span class="flag">check</span> were guessed from a week range or table layout: please confirm them.</p>
+    <div class="filters"><label><input type="checkbox" id="onlyLow"> Show only rows to check</label></div>
+    <div class="tablewrap"><table id="items"><thead><tr><th>Keep</th><th>Date</th><th>Time</th><th>Type</th><th>Course</th><th>Item</th><th>From the syllabus</th></tr></thead><tbody></tbody></table></div>
+    <button id="addRow" class="btn ghost">+ Add a row</button>
+  </section>
+
+  <section class="card" id="exportCard" hidden>
+    <h2>4. Export</h2>
+    <div class="row">
+      <label>Remind me <input type="number" id="remind" min="0" max="30" value="2" style="width:4em"> days before (0 = off)</label>
+      <button id="icsBtn" class="btn primary">Download .ics calendar</button>
+      <button id="csvBtn" class="btn">Download CSV</button>
+    </div>
+    <p class="muted">The .ics file imports into Google Calendar, Outlook and Apple Calendar.</p>
+  </section>
+</main>
+<footer>
+  <p>Open source (MIT). PDF reading by <a href="https://mozilla.github.io/pdf.js/">pdf.js</a> (Apache-2.0). Built during LaunchPad Hacks (Dec 2026) with Claude Code (an AI coding agent) directed by Ferbin.</p>
+</footer>
+<script src="lib/parser.js"></script>
+<script src="lib/conflicts.js"></script>
+<script src="lib/exporters.js"></script>
+<script src="lib/pdftext.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

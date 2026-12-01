@@ -1,0 +1,13 @@
+{
+  "name": "syllabussync",
+  "version": "1.0.0",
+  "description": "Turn course syllabus PDFs into a reviewed calendar (.ics) in the browser.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "eval:dev": "node eval/run_eval.mjs dev",
+    "eval:heldout": "node eval/run_eval.mjs heldout"
+  },
+  "devDependencies": { "pdfjs-dist": "4.10.38" }
+}
